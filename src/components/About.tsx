@@ -29,7 +29,7 @@ export function About() {
             <div className="relative overflow-hidden rounded-[28px] border border-white/10 bg-obsidian-900 shadow-[0_30px_80px_-24px_rgba(0,0,0,0.95)]">
               <div className="relative aspect-[16/10] w-full">
                 <Image
-                  src="/images/about-studio.jpg"
+                  src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/about-studio.jpg`}
                   alt="Minimalist dark basalt and smoked glass architectural studio interior with subtle electric blue linear lighting"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"

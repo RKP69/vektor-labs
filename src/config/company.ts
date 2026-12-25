@@ -6,6 +6,8 @@
  * organization's verified details in one place.
  */
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const SITE_CONFIG = {
   brandName: "Vektor Labs",
   legalName: "Vektor Labs (Editable Sample Profile)",
@@ -203,7 +205,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Atlas Edge Compute Fabric",
     sector: "Industrial Infrastructure (Sample Case)",
     year: "2026",
-    image: "/images/project-atlas.jpg",
+    image: `${BASE_PATH}/images/project-atlas.jpg`,
     imageAlt: "Dark anodized modular edge-compute hardware cluster with subtle electric blue optical fiber illumination",
     summary:
       "Multi-region telemetry and zero-downtime orchestration console for distributed edge nodes.",
@@ -228,7 +230,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Meridian Neural Product Stage",
     sector: "Deep Tech & Photonics (Sample Case)",
     year: "2026",
-    image: "/images/project-meridian.jpg",
+    image: `${BASE_PATH}/images/project-meridian.jpg`,
     imageAlt: "Floating optical glass prism sculpture casting subtle electric blue caustics over a charcoal slate plinth",
     summary:
       "Interactive WebGL launch flagship and guided architecture explorer for enterprise buyers.",
@@ -253,7 +255,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Helios Decision Intelligence",
     sector: "Financial Operations (Sample Case)",
     year: "2025",
-    image: "/images/project-helios.jpg",
+    image: `${BASE_PATH}/images/project-helios.jpg`,
     imageAlt: "Minimalist matte-black architectural data center corridor with thin electric blue linear lighting",
     summary:
       "Executive revenue command center combining deterministic analytics with grounded AI briefings.",
@@ -278,7 +280,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: "Kestrel Autonomous Fleet Portal",
     sector: "Robotics & Field Ops (Sample Case)",
     year: "2025",
-    image: "/images/project-kestrel.jpg",
+    image: `${BASE_PATH}/images/project-kestrel.jpg`,
     imageAlt: "Machined carbon-fiber autonomous spatial sensor array resting on a dark charcoal plinth",
     summary:
       "Mission-planning workspace, firmware governance, and maintenance forecasting suite.",
